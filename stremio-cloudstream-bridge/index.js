@@ -2,7 +2,7 @@ const express = require('express');
 const { listCatalog, getStreams } = require('./src/cloudstreamAdapter');
 
 const app = express();
-const PORT = process.env.PORT || 7000;
+const PORT = process.env.PORT || 10000; 
 
 const manifest = {
   id: 'org.local.cloudstream.bridge',
