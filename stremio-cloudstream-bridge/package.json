@@ -1,7 +1,7 @@
 {
-  "name": "stremio-cloudstream-bridge-template",
+  "name": "stremio-cloudstream-bridge",
   "version": "0.1.0",
-  "description": "Template Stremio addon scaffold for bridging CloudStream-style sources into Stremio",
+  "description": "CloudStream Bridge for Stremio",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
